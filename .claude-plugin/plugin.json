@@ -1,0 +1,13 @@
+{
+  "name": "context-switcher",
+  "version": "1.0.0",
+  "description": "Smooth mental transitions between tasks using a 3-minute context reset ritual.",
+  "author": {
+    "name": "ADHD Skills Suite",
+    "email": "support@adhd-skills.com",
+    "url": "https://adhd-skills.com"
+  },
+  "keywords": ["ADHD", "productivity", "focus", "neurodiversity"],
+  "license": "MIT",
+  "homepage": "https://adhd-skills.com/context-switcher"
+}
